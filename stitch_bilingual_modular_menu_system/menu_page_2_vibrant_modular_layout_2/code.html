@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sama Menu - Page 2</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@700;800&amp;family=Work+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#81000a",
+                        "surface-container-high": "#e7e8e9",
+                        "on-tertiary": "#ffffff",
+                        "surface-variant": "#e1e3e4",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-container": "#663100",
+                        "secondary": "#944a00",
+                        "outline": "#8e706d",
+                        "background": "#f8f9fa",
+                        "error-container": "#ffdad6",
+                        "surface-container-highest": "#e1e3e4",
+                        "on-secondary-fixed": "#301400",
+                        "surface-container-low": "#f3f4f5",
+                        "on-primary": "#ffffff",
+                        "secondary-container": "#fc8f34",
+                        "on-tertiary-fixed": "#091d2e",
+                        "surface-bright": "#f8f9fa",
+                        "on-secondary-fixed-variant": "#713700",
+                        "inverse-primary": "#ffb4ab",
+                        "on-tertiary-container": "#b8cbe1",
+                        "surface": "#f8f9fa",
+                        "tertiary-fixed": "#d1e4fb",
+                        "on-tertiary-fixed-variant": "#36485b",
+                        "surface-tint": "#b32725",
+                        "on-surface-variant": "#5a413e",
+                        "primary-fixed": "#ffdad6",
+                        "tertiary-container": "#445669",
+                        "tertiary-fixed-dim": "#b5c8df",
+                        "primary-container": "#a51c1c",
+                        "on-surface": "#191c1d",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed": "#410002",
+                        "on-secondary": "#ffffff",
+                        "outline-variant": "#e2beba",
+                        "inverse-surface": "#2e3132",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#f0f1f2",
+                        "primary-fixed-dim": "#ffb4ab",
+                        "on-primary-container": "#ffb7af",
+                        "on-primary-fixed-variant": "#910910",
+                        "on-background": "#191c1d",
+                        "on-error": "#ffffff",
+                        "surface-container": "#edeeef",
+                        "surface-dim": "#d9dadb",
+                        "tertiary": "#2d3f51",
+                        "secondary-fixed-dim": "#ffb783",
+                        "secondary-fixed": "#ffdcc5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "16px",
+                        "margin": "24px",
+                        "container-padding": "12px",
+                        "unit": "4px",
+                        "item-gap": "8px"
+                    },
+                    "fontFamily": {
+                        "price": ["Epilogue"],
+                        "category-header": ["Epilogue"],
+                        "item-name-ar": ["Work Sans"],
+                        "item-name-de": ["Work Sans"],
+                        "meta-label": ["Work Sans"],
+                        "description": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "price": ["16px", { "lineHeight": "1", "fontWeight": "700" }],
+                        "category-header": ["28px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "item-name-ar": ["18px", { "lineHeight": "1.4", "fontWeight": "700" }],
+                        "item-name-de": ["16px", { "lineHeight": "1.4", "fontWeight": "700" }],
+                        "meta-label": ["10px", { "lineHeight": "1", "fontWeight": "600" }],
+                        "description": ["12px", { "lineHeight": "1.5", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-dots {
+            border-bottom: 2px dotted theme('colors.outline-variant');
+            flex-grow: 1;
+            margin: 0 12px;
+            position: relative;
+            top: -6px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased pb-24 md:pb-0">
+<!-- TopAppBar -->
+<header class="bg-red-800 dark:bg-red-950 text-white dark:text-red-100 docked full-width top-0 sticky z-50 border-b-2 border-red-900 dark:border-black shadow-lg">
+<div class="flex justify-between items-center w-full px-6 py-3 max-w-screen-2xl mx-auto">
+<div class="text-2xl font-black text-white italic">Sama</div>
+<nav class="hidden md:flex gap-6 items-center">
+<a class="text-red-100/80 font-medium hover:text-white hover:bg-red-700 dark:hover:bg-red-900 transition-colors px-3 py-1 rounded-DEFAULT" href="#">Breakfast</a>
+<a class="text-red-100/80 font-medium hover:text-white hover:bg-red-700 dark:hover:bg-red-900 transition-colors px-3 py-1 rounded-DEFAULT" href="#">Main</a>
+<a class="text-white font-black border-b-2 border-white pb-1 scale-95 duration-150" href="#">Drinks</a>
+<a class="text-white font-black border-b-2 border-white pb-1 scale-95 duration-150" href="#">Desserts</a>
+</nav>
+<button class="hover:bg-red-700 dark:hover:bg-red-900 transition-colors p-2 rounded-full">
+<span class="material-symbols-outlined" data-icon="language">language</span>
+</button>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-gutter py-margin grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Column 1: Waffel & Imperator -->
+<div class="flex flex-col gap-6">
+<!-- Category Header: WAFFEL -->
+<div class="bg-primary text-on-primary py-container-padding px-gutter flex justify-between items-center rounded-DEFAULT shadow-sm">
+<h2 class="font-category-header text-category-header uppercase tracking-tight">WAFFEL</h2>
+<h2 class="font-category-header text-category-header">وافل</h2>
+</div>
+<!-- Waffel Items Grid -->
+<div class="bg-surface-container-lowest p-container-padding border border-outline-variant rounded-DEFAULT flex flex-col gap-unit">
+<div class="w-full h-48 bg-surface-container-high rounded-DEFAULT mb-4 overflow-hidden relative shadow-sm border border-outline-variant">
+<img alt="Decadent Belgian waffle topped with fresh strawberries, blueberries, and a generous drizzle of dark chocolate syrup on a rustic white plate" class="w-full h-full object-cover" data-alt="Decadent Belgian waffle topped with fresh strawberries, blueberries, and a generous drizzle of dark chocolate syrup on a rustic white plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0rcOsEYkUTcaBei02NM--DKgcbQ0QC5o3GdcLZSZQs4q7rZZA4rED4ICZyBpSP7Y5wXCqMJgpbvp6jQc5a9sHJB4Xf8RyEYgh7sCrrjMOO1QdQyfHpAiBO6tSJMkLbDNIwXOLUObqWGY-5txBpbwonBuykJElVB_PlBXihVzjiq8RL5Ze2t6bRjRpBdGZCZ-tAN8y0Cx63jdDa_0OoLjNkOubTl0e5joRqn2STLCBsZISktH13_YlXnrnvSKtZOnNpGbjQV6X66Y"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4 flex justify-between items-end">
+<span class="text-on-primary font-item-name-de text-item-name-de">Homs Waffel</span>
+<span class="text-on-primary font-price text-price">€ 8,00</span>
+</div>
+</div>
+<!-- Menu Item Row -->
+<div class="flex items-baseline py-item-gap border-b border-outline-variant/30 last:border-0">
+<div class="flex-shrink-0">
+<span class="font-item-name-de text-item-name-de text-on-background">Kinder Waffel</span>
+</div>
+<div class="text-dots"></div>
+<div class="flex-shrink-0 text-right flex gap-3 items-baseline">
+<span class="font-price text-price text-on-surface-variant">€ 7,50</span>
+<span class="font-item-name-ar text-item-name-ar text-on-background">وافل كيندر</span>
+</div>
+</div>
+<div class="flex items-baseline py-item-gap border-b border-outline-variant/30 last:border-0">
+<div class="flex-shrink-0">
+<span class="font-item-name-de text-item-name-de text-on-background">Nutella Waffel</span>
+</div>
+<div class="text-dots"></div>
+<div class="flex-shrink-0 text-right flex gap-3 items-baseline">
+<span class="font-price text-price text-on-surface-variant">€ 7,00</span>
+<span class="font-item-name-ar text-item-name-ar text-on-background">وافل نوتيلا</span>
+</div>
+</div>
+</div>
+<!-- Category Header: IMPERATOR -->
+<div class="bg-primary text-on-primary py-container-padding px-gutter flex justify-between items-center rounded-DEFAULT shadow-sm mt-4">
+<h2 class="font-category-header text-category-header uppercase tracking-tight">IMPERATOR</h2>
+<h2 class="font-category-header text-category-header">امبراطور</h2>
+</div>
+<div class="bg-surface-container-lowest p-container-padding border border-outline-variant rounded-DEFAULT flex flex-col gap-unit">
+<div class="w-full h-40 bg-surface-container-high rounded-DEFAULT mb-4 overflow-hidden relative shadow-sm border border-outline-variant">
+<img alt="Elaborate fruit cocktail in a tall glass, layered with exotic fruits, cream, and colorful syrups, garnished with an umbrella and fresh mint" class="w-full h-full object-cover" data-alt="Elaborate fruit cocktail in a tall glass, layered with exotic fruits, cream, and colorful syrups, garnished with an umbrella and fresh mint" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC117OyndCk3-Ld4Uisg97t1P3krFuQIRp2N2NMUJcy2ngP0Mtfe0k0SqakgRGK64tnktCB4d77tDVqCEc_yqbckb0AQs0pUHmLfZgTYUSPpvV9pZbkfeocRQMB-MmbcTfP9nL3Ns35Qn50KZviNAOxnaO1k0iyx1LpydPH3Jn8bqJ-UBwh8b3pdGN-KO7cHYqIuMbngLSrasbXv5bN6z8QbhJUZ-Lfd-UJ8sMiMNMcZPXMHBjYWTSPm57VqS8C-rZRZqpGAxtbMp0"/>
+</div>
+<div class="flex items-baseline py-item-gap border-b border-outline-variant/30 last:border-0">
+<div class="flex-shrink-0">
+<span class="font-item-name-de text-item-name-de text-on-background">Homs Imperator</span>
+</div>
+<div class="text-dots"></div>
+<div class="flex-shrink-0 text-right flex gap-3 items-baseline">
+<span class="font-price text-price text-on-surface-variant">€ 8,50</span>
+<span class="font-item-name-ar text-item-name-ar text-on-background">امبراطور حمص</span>
+</div>
+</div>
+<div class="flex items-baseline py-item-gap border-b border-outline-variant/30 last:border-0">
+<div class="flex-shrink-0">
+<span class="font-item-name-de text-item-name-de text-on-background">Mango Imperator</span>
+</div>
+<div class="text-dots"></div>
+<div class="flex-shrink-0 text-right flex gap-3 items-baseline">
+<span class="font-price text-price text-on-surface-variant">€ 8,00</span>
+<span class="font-item-name-ar text-item-name-ar text-on-background">امبراطور مانجو</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Column 2: Obst Salat & Milkshake -->
+<div class="flex flex-col gap-6">
+<!-- Category Header: OBST SALAT -->
+<div class="bg-primary text-on-primary py-container-padding px-gutter flex justify-between items-center rounded-DEFAULT shadow-sm">
+<h2 class="font-category-header text-category-header uppercase tracking-tight">OBST SALAT</h2>
+<h2 class="font-category-header text-category-header">سلطات فواكه</h2>
+</div>
+<div class="bg-surface-container-lowest p-container-padding border border-outline-variant rounded-DEFAULT flex flex-col gap-unit">
+<div class="flex items-center gap-4 mb-4">
+<div class="w-20 h-20 rounded-full border border-outline-variant overflow-hidden flex-shrink-0 shadow-sm">
+<img alt="Fresh fruit salad in a white bowl with vibrant strawberries, kiwi, blueberries, and melon chunks under bright natural light" class="w-full h-full object-cover" data-alt="Fresh fruit salad in a white bowl with vibrant strawberries, kiwi, blueberries, and melon chunks under bright natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSkq1KsLmbhiP4XotwNEH-YxFqQhHITVokyC9dmMQht9TVstFb1xebOGs6ZSWtt4UCQYyiAYe6BuNsX2S_oVuHrksF3_vB4rChlQ5511JaDSsOoL930PU4qrg4L-d3H2lDsl40j-l3M8Rd8vZh880xYgcB2isVI4jsEKQ5aQaZlEbjoF92eb67h0kaCWfByUf5gcwfE3VKM4IK4o5Y5Tl5JFpa5D7IYARJNU-6OjnGgJMZX34iVE7bQM933C8UZiGNjM1NG2kH58g"/>
+</div>
+<div class="flex-grow flex flex-col justify-center">
+<div class="flex items-baseline">
+<span class="font-item-name-de text-item-name-de text-on-background">Spezial Obst Salat</span>
+<div class="text-dots"></div>
+<span class="font-item-name-ar text-item-name-ar text-on-background">سلطة فواكه سبشيال</span>
+</div>
+<div class="flex justify-between items-center mt-1">
+<span class="font-description text-description text-on-surface-variant">Mit extra Sahne und Nüssen</span>
+<span class="font-price text-price text-primary">€ 9,00</span>
+</div>
+</div>
+</div>
+<div class="flex items-baseline py-item-gap border-b border-outline-variant/30 last:border-0">
+<div class="flex-shrink-0">
+<span class="font-item-name-de text-item-name-de text-on-background">Normal Obst Salat</span>
+</div>
+<div class="text-dots"></div>
+<div class="flex-shrink-0 text-right flex gap-3 items-baseline">
+<span class="font-price text-price text-on-surface-variant">€ 7,50</span>
+<span class="font-item-name-ar text-item-name-ar text-on-background">سلطة فواكه عادي</span>
+</div>
+</div>
+</div>
+<!-- Category Header: MILKSHAKE -->
+<div class="bg-primary text-on-primary py-container-padding px-gutter flex justify-between items-center rounded-DEFAULT shadow-sm mt-4">
+<h2 class="font-category-header text-category-header uppercase tracking-tight">MILKSHAKE</h2>
+<h2 class="font-category-header text-category-header">ميلك شيك</h2>
+</div>
+<div class="bg-surface-container-lowest p-container-padding border border-outline-variant rounded-DEFAULT grid grid-cols-2 gap-4">
+<!-- Milkshake Item -->
+<div class="flex flex-col items-center text-center gap-2">
+<div class="w-24 h-24 rounded-full border border-outline-variant overflow-hidden shadow-sm relative">
+<img alt="Thick strawberry milkshake in a tall diner glass, topped with a mountain of whipped cream and a fresh strawberry, pink background" class="w-full h-full object-cover" data-alt="Thick strawberry milkshake in a tall diner glass, topped with a mountain of whipped cream and a fresh strawberry, pink background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXGS-yDwDWGq5j5cOTtL7tihgF0azysnjRucYF9orDF8F4-ebgzBGCkAAULnqSwfdW3flR_BP1AbgqOZO1rfJ5tSKPzI3xc_m21jzwGGO8suwR5piCEMmgUf8necxckh0MfNfY8mzhSPbn8w_d1ATuTxTb01t_LILe5LMd9hxdveaFWHont18re8C8d8rrTy04iD6Zb3HtM4OVbsipX_YEwD4MzSZK_UsJNRWi-N-i19k4xE2iJXS0C2gpXZQjEvZdNPLdpEahbwU"/>
+<div class="absolute inset-0 ring-1 ring-inset ring-black/10 rounded-full"></div>
+</div>
+<span class="font-item-name-de text-item-name-de text-on-background leading-tight">Erdbeere<br/>Milchshake</span>
+<span class="font-price text-price text-primary">€ 5,50</span>
+</div>
+<!-- Milkshake Item -->
+<div class="flex flex-col items-center text-center gap-2">
+<div class="w-24 h-24 rounded-full border border-outline-variant overflow-hidden shadow-sm relative">
+<img alt="Rich chocolate milkshake overflowing from a mason jar, dripping chocolate sauce, topped with brownies and chocolate curls" class="w-full h-full object-cover" data-alt="Rich chocolate milkshake overflowing from a mason jar, dripping chocolate sauce, topped with brownies and chocolate curls" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuFnMnej9657SGBNsComMPH2kFrqME9QvsA7thPf0o3bSmIuWFzWmEOgkZgXI3DV4KKyljafalnQlygguyJjQgWKKdhts4Giufxn-u1ad3-SC3T1KNG-E3xl0wQbe5UPsie-EO1c34fPZbh8Z4UJKBuKijvhppfP97TLYSBTp3VZCo6HI5I3xl6P6PrlVIMvRGHpGQm5Ar8-4p68pcR5W2jfppMJNJwLJliHEmODdPbZw-u-o2Il8rzPkurREl-_nXP6w1G8p0qU8"/>
+<div class="absolute inset-0 ring-1 ring-inset ring-black/10 rounded-full"></div>
+</div>
+<span class="font-item-name-de text-item-name-de text-on-background leading-tight">Schoko<br/>Milchshake</span>
+<span class="font-price text-price text-primary">€ 5,50</span>
+</div>
+<!-- Milkshake Item -->
+<div class="flex flex-col items-center text-center gap-2">
+<div class="w-24 h-24 rounded-full border border-outline-variant overflow-hidden shadow-sm relative bg-surface-container-high flex justify-center items-center">
+<span class="material-symbols-outlined text-4xl text-outline" data-icon="icecream">icecream</span>
+</div>
+<span class="font-item-name-de text-item-name-de text-on-background leading-tight">Vanille<br/>Milchshake</span>
+<span class="font-price text-price text-primary">€ 5,00</span>
+</div>
+<!-- Milkshake Item -->
+<div class="flex flex-col items-center text-center gap-2">
+<div class="w-24 h-24 rounded-full border border-outline-variant overflow-hidden shadow-sm relative bg-surface-container-high flex justify-center items-center">
+<span class="material-symbols-outlined text-4xl text-outline" data-icon="coffee">coffee</span>
+</div>
+<span class="font-item-name-de text-item-name-de text-on-background leading-tight">Eis Kaffee<br/>قهوة مثلجة</span>
+<span class="font-price text-price text-primary">€ 4,50</span>
+</div>
+</div>
+</div>
+<!-- Column 3: Säfte & Shisha -->
+<div class="flex flex-col gap-6">
+<!-- Category Header: SÄFTE -->
+<div class="bg-primary text-on-primary py-container-padding px-gutter flex justify-between items-center rounded-DEFAULT shadow-sm">
+<h2 class="font-category-header text-category-header uppercase tracking-tight">SÄFTE</h2>
+<h2 class="font-category-header text-category-header">عصائر</h2>
+</div>
+<div class="bg-surface-container-lowest p-container-padding border border-outline-variant rounded-DEFAULT flex flex-col gap-unit">
+<div class="flex items-baseline py-item-gap border-b border-outline-variant/30 last:border-0">
+<div class="flex-shrink-0">
+<span class="font-item-name-de text-item-name-de text-on-background">Orange Frisch</span>
+</div>
+<div class="text-dots"></div>
+<div class="flex-shrink-0 text-right flex gap-3 items-baseline">
+<span class="font-price text-price text-on-surface-variant">€ 4,50</span>
+<span class="font-item-name-ar text-item-name-ar text-on-background">برتقال طازج</span>
+</div>
+</div>
+<div class="flex items-baseline py-item-gap border-b border-outline-variant/30 last:border-0">
+<div class="flex-shrink-0">
+<span class="font-item-name-de text-item-name-de text-on-background">Granatapfel</span>
+</div>
+<div class="text-dots"></div>
+<div class="flex-shrink-0 text-right flex gap-3 items-baseline">
+<span class="font-price text-price text-on-surface-variant">€ 5,00</span>
+<span class="font-item-name-ar text-item-name-ar text-on-background">رمان</span>
+</div>
+</div>
+<div class="flex items-baseline py-item-gap border-b border-outline-variant/30 last:border-0">
+<div class="flex-shrink-0">
+<span class="font-item-name-de text-item-name-de text-on-background">Zitrone Minze</span>
+</div>
+<div class="text-dots"></div>
+<div class="flex-shrink-0 text-right flex gap-3 items-baseline">
+<span class="font-price text-price text-on-surface-variant">€ 4,50</span>
+<span class="font-item-name-ar text-item-name-ar text-on-background">ليمون نعناع</span>
+</div>
+</div>
+<div class="flex items-baseline py-item-gap border-b border-outline-variant/30 last:border-0">
+<div class="flex-shrink-0">
+<span class="font-item-name-de text-item-name-de text-on-background">Mojito (Div. Sorten)</span>
+</div>
+<div class="text-dots"></div>
+<div class="flex-shrink-0 text-right flex gap-3 items-baseline">
+<span class="font-price text-price text-on-surface-variant">€ 6,00</span>
+<span class="font-item-name-ar text-item-name-ar text-on-background">موخيتو</span>
+</div>
+</div>
+</div>
+<!-- Category Header: SHISHA -->
+<div class="bg-primary text-on-primary py-container-padding px-gutter flex justify-between items-center rounded-DEFAULT shadow-sm mt-4">
+<h2 class="font-category-header text-category-header uppercase tracking-tight">SHISHA</h2>
+<h2 class="font-category-header text-category-header">أركيلة</h2>
+</div>
+<div class="bg-surface-container-lowest p-container-padding border border-outline-variant rounded-DEFAULT flex flex-col gap-unit relative overflow-hidden">
+<!-- Watermark icon -->
+<span class="material-symbols-outlined absolute -right-4 -bottom-4 text-[120px] text-outline-variant/20 rotate-12" data-icon="smoking_rooms">smoking_rooms</span>
+<div class="relative z-10">
+<div class="flex items-baseline py-item-gap border-b border-outline-variant/30 last:border-0">
+<div class="flex-shrink-0">
+<span class="font-item-name-de text-item-name-de text-on-background">Doppelapfel</span>
+</div>
+<div class="text-dots"></div>
+<div class="flex-shrink-0 text-right flex gap-3 items-baseline">
+<span class="font-price text-price text-on-surface-variant">€ 12,00</span>
+<span class="font-item-name-ar text-item-name-ar text-on-background">تفاحتين</span>
+</div>
+</div>
+<div class="flex items-baseline py-item-gap border-b border-outline-variant/30 last:border-0">
+<div class="flex-shrink-0">
+<span class="font-item-name-de text-item-name-de text-on-background">Traube Minze</span>
+</div>
+<div class="text-dots"></div>
+<div class="flex-shrink-0 text-right flex gap-3 items-baseline">
+<span class="font-price text-price text-on-surface-variant">€ 12,00</span>
+<span class="font-item-name-ar text-item-name-ar text-on-background">عنب نعناع</span>
+</div>
+</div>
+<div class="flex items-baseline py-item-gap border-b border-outline-variant/30 last:border-0">
+<div class="flex-shrink-0">
+<span class="font-item-name-de text-item-name-de text-on-background">Zitrone Minze</span>
+</div>
+<div class="text-dots"></div>
+<div class="flex-shrink-0 text-right flex gap-3 items-baseline">
+<span class="font-price text-price text-on-surface-variant">€ 12,00</span>
+<span class="font-item-name-ar text-item-name-ar text-on-background">ليمون نعناع</span>
+</div>
+</div>
+<div class="flex items-baseline py-item-gap border-b border-outline-variant/30 last:border-0">
+<div class="flex-shrink-0">
+<span class="font-item-name-de text-item-name-de text-on-background text-primary">Spezial Kopf</span>
+<span class="inline-block ml-2 px-1 bg-secondary-container text-on-secondary-container text-[10px] font-bold rounded-sm">NEU</span>
+</div>
+<div class="text-dots"></div>
+<div class="flex-shrink-0 text-right flex gap-3 items-baseline">
+<span class="font-price text-price text-primary">€ 15,00</span>
+<span class="font-item-name-ar text-item-name-ar text-on-background text-primary">رأس سبشيال</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-gray-50 dark:bg-black text-gray-900 dark:text-gray-100 full-width py-12 px-6 mt-12 border-t-4 border-red-700 flat no shadows">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-7xl mx-auto w-full">
+<div class="flex flex-col gap-2">
+<div class="text-red-700 dark:text-red-500 font-black text-xl">Sama</div>
+<p class="font-description text-sm leading-relaxed text-gray-600 dark:text-gray-400">Authentic Mediterranean Flavors</p>
+<div class="mt-4 flex gap-4">
+<a class="text-gray-600 dark:text-gray-400 hover:text-red-600 dark:hover:text-red-400 transition-opacity opacity-80 hover:opacity-100" href="#">
+<svg aria-hidden="true" class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z" fill-rule="evenodd"></path></svg>
+</a>
+<a class="text-gray-600 dark:text-gray-400 hover:text-red-600 dark:hover:text-red-400 transition-opacity opacity-80 hover:opacity-100" href="#">
+<svg aria-hidden="true" class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" fill-rule="evenodd"></path></svg>
+</a>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="font-bold text-lg">Links</h3>
+<nav class="flex flex-col gap-1">
+<a class="text-gray-600 dark:text-gray-400 hover:text-red-600 dark:hover:text-red-400 underline underline-offset-4 text-sm" href="#">Impressum</a>
+<a class="text-gray-600 dark:text-gray-400 hover:text-red-600 dark:hover:text-red-400 underline underline-offset-4 text-sm" href="#">Privacy Policy</a>
+<a class="text-gray-600 dark:text-gray-400 hover:text-red-600 dark:hover:text-red-400 underline underline-offset-4 text-sm" href="#">Contact Us</a>
+<a class="text-gray-600 dark:text-gray-400 hover:text-red-600 dark:hover:text-red-400 underline underline-offset-4 text-sm" href="#">Locations</a>
+</nav>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="font-bold text-lg">Contact</h3>
+<p class="font-description text-sm leading-relaxed text-gray-600 dark:text-gray-400">123 Culinary Lane<br/>Food City, FC 12345</p>
+<p class="font-description text-sm leading-relaxed text-gray-600 dark:text-gray-400">+1 (555) 123-4567</p>
+</div>
+</div>
+<div class="max-w-7xl mx-auto w-full mt-8 pt-4 border-t border-gray-200 dark:border-gray-800 text-center text-xs text-gray-500">
+            © 2024 Sama Mediterranean Kitchen. All Rights Reserved.
+        </div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-2 pb-safe bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800 shadow-[0_-4px_10px_rgba(0,0,0,0.1)] z-50">
+<a class="flex flex-col items-center justify-center text-red-700 dark:text-red-400 bg-red-50 dark:bg-red-900/20 rounded-xl px-3 py-1 translate-y-[-2px] transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="restaurant_menu">restaurant_menu</span>
+<span class="text-[11px] font-bold uppercase tracking-wider mt-1">Menu</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-500 dark:text-gray-400 px-3 py-1 hover:text-red-600 dark:hover:text-red-300" href="#">
+<span class="material-symbols-outlined" data-icon="local_offer">local_offer</span>
+<span class="text-[11px] font-bold uppercase tracking-wider mt-1">Offers</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-500 dark:text-gray-400 px-3 py-1 hover:text-red-600 dark:hover:text-red-300" href="#">
+<span class="material-symbols-outlined" data-icon="shopping_basket">shopping_basket</span>
+<span class="text-[11px] font-bold uppercase tracking-wider mt-1">Cart</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-500 dark:text-gray-400 px-3 py-1 hover:text-red-600 dark:hover:text-red-300" href="#">
+<span class="material-symbols-outlined" data-icon="info">info</span>
+<span class="text-[11px] font-bold uppercase tracking-wider mt-1">Info</span>
+</a>
+</nav>
+</body></html>

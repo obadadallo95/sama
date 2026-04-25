@@ -1,0 +1,264 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #81000a;
+  --color-primary-container: #ffdad9;
+  --color-on-primary: #ffffff;
+  
+  --color-secondary: #944a00;
+  --color-secondary-container: #ffdcbe;
+  --color-on-secondary: #ffffff;
+  
+  --color-tertiary: #5d5d5d;
+  --color-on-tertiary: #ffffff;
+  
+  --color-surface: #fdfcf0;
+  --color-surface-dim: #e8e7dc;
+  --color-on-surface: #1d1b16;
+  --color-surface-bright: #f8f9fa;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f7f3e1;
+  --color-surface-container: #f1ebd0;
+  --color-surface-container-high: #e7e8e9;
+  --color-surface-container-highest: #e1e3e4;
+  
+  --color-outline: #7e7667;
+  --color-outline-variant: #d0c5b4;
+  --color-error: #ba1a1a;
+  
+  --font-epilogue: "Epilogue", sans-serif;
+  --font-work: "Work Sans", sans-serif;
+  
+  --radius-sm: 0.125rem;
+  --radius-default: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  
+  --spacing-unit: 4px;
+  --spacing-gutter: 16px;
+  --spacing-margin: 24px;
+}
+
+@layer base {
+  :root {
+    font-family: 'Work Sans', system-ui, Avenir, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-weight: 400;
+    background-color: #f8f9fa;
+    color: #191c1d;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-epilogue);
+  }
+}
+
+/* Custom styles for the menu editor */
+.admin-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #81000a #edeeef;
+}
+
+.admin-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.admin-scroll::-webkit-scrollbar-track {
+  background: #edeeef;
+}
+
+.admin-scroll::-webkit-scrollbar-thumb {
+  background-color: #81000a;
+  border-radius: 20px;
+}
+
+/* Theme-specific overrides */
+.theme-heritage {
+  --primary: #81000a;
+  --secondary: #c5a059;
+  --surface-dim: #f5f0e8;
+}
+
+.theme-modern {
+  --primary: #1a1c1e;
+  --secondary: #4a4a4a;
+  --surface-dim: #f8f8f8;
+}
+
+.theme-rustic {
+  --primary: #944a00;
+  --secondary: #8b5a2b;
+  --surface-dim: #f4efe6;
+}
+
+.theme-classic {
+  --primary: #1e3a5f;
+  --secondary: #5a7a9a;
+  --surface-dim: #f0f4f8;
+}
+
+.theme-minimal {
+  --primary: #2d2d2d;
+  --secondary: #666666;
+  --surface-dim: #ffffff;
+}
+
+.ornate-divider {
+  background-image: url("data:image/svg+xml,%3Csvg width='100' height='20' viewBox='0 0 100 20' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 10 Q 25 0 50 10 T 100 10' fill='none' stroke='%23c5a059' stroke-width='1'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-position: center;
+  height: 20px;
+  width: 100%;
+}
+
+/* Print optimizations */
+@media screen {
+  .menu-sheet-stack {
+    position: fixed;
+    top: 0;
+    left: -200vw;
+    width: max-content;
+    visibility: hidden;
+    pointer-events: none;
+    z-index: -1;
+  }
+
+  .print-sheet {
+    max-width: min(100%, var(--sheet-width));
+    margin-inline: auto;
+    overflow: hidden;
+    border-radius: 18px;
+  }
+
+  .booklet-sheet {
+    background:
+      linear-gradient(to right, transparent calc(50% - 2px), rgba(0, 0, 0, 0.06) calc(50% - 2px), rgba(0, 0, 0, 0.06) calc(50% + 2px), transparent calc(50% + 2px)),
+      white;
+  }
+
+  .sheet-slot {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+  }
+
+  .page-fit-frame {
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+  }
+
+  .menu-logical-page {
+    isolation: isolate;
+  }
+}
+
+@media print {
+  /* ── page setup ── */
+  @page {
+    size: A3 landscape;
+    margin: 0mm !important;
+  }
+
+  /* ── Visibility Trick ── */
+  /* 1. Hide everything by default */
+  body * {
+    visibility: hidden !important;
+  }
+
+  /* 2. Show only the preview area and its children */
+  #root,
+  #root > div,
+  #menu-preview-area,
+  #menu-preview-area * {
+    visibility: visible !important;
+  }
+
+  /* 3. Explicitly hide UI elements that might still be visible */
+  .no-print,
+  .no-print *,
+  button,
+  [data-admin-panel],
+  .admin-panel {
+    display: none !important;
+    visibility: hidden !important;
+  }
+
+  /* 4. Reset containers to be full-page and visible */
+  html, body, #root, #root > div {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+    position: static !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: white !important;
+    box-shadow: none !important;
+    transform: none !important;
+  }
+
+  #menu-preview-area {
+    display: block !important;
+    position: absolute !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 100% !important;
+    height: auto !important;
+    overflow: visible !important;
+    z-index: 9999 !important;
+  }
+
+  #menu-preview-area > div {
+    width: 100% !important;
+    display: block !important;
+  }
+
+  /* ── printed page ── */
+  .print-page {
+    display: flex !important;
+    flex-direction: column !important;
+    position: relative !important;
+    width: 420mm !important;
+    height: 297mm !important;
+    margin: 0 !important;
+    padding: 12mm !important; /* Matches default margin */
+    box-sizing: border-box !important;
+    background: white !important;
+    page-break-after: always !important;
+    break-after: page !important;
+    overflow: hidden !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .print-page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+
+  /* ── colors ── */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .grayscale, .grayscale * {
+    filter: grayscale(100%) !important;
+    -webkit-filter: grayscale(100%) !important;
+  }
+
+  .break-inside-avoid {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+}

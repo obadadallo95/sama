@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Al-Andalus Cuisine Menu</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@700;800&amp;family=Work+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#81000a",
+                        "surface-container-high": "#e7e8e9",
+                        "on-tertiary": "#ffffff",
+                        "surface-variant": "#e1e3e4",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-container": "#663100",
+                        "secondary": "#944a00",
+                        "outline": "#8e706d",
+                        "background": "#f8f9fa",
+                        "error-container": "#ffdad6",
+                        "surface-container-highest": "#e1e3e4",
+                        "on-secondary-fixed": "#301400",
+                        "surface-container-low": "#f3f4f5",
+                        "on-primary": "#ffffff",
+                        "secondary-container": "#fc8f34",
+                        "on-tertiary-fixed": "#091d2e",
+                        "surface-bright": "#f8f9fa",
+                        "on-secondary-fixed-variant": "#713700",
+                        "inverse-primary": "#ffb4ab",
+                        "on-tertiary-container": "#b8cbe1",
+                        "surface": "#f8f9fa",
+                        "tertiary-fixed": "#d1e4fb",
+                        "on-tertiary-fixed-variant": "#36485b",
+                        "surface-tint": "#b32725",
+                        "on-surface-variant": "#5a413e",
+                        "primary-fixed": "#ffdad6",
+                        "tertiary-container": "#445669",
+                        "tertiary-fixed-dim": "#b5c8df",
+                        "primary-container": "#a51c1c",
+                        "on-surface": "#191c1d",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed": "#410002",
+                        "on-secondary": "#ffffff",
+                        "outline-variant": "#e2beba",
+                        "inverse-surface": "#2e3132",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#f0f1f2",
+                        "primary-fixed-dim": "#ffb4ab",
+                        "on-primary-container": "#ffb7af",
+                        "on-primary-fixed-variant": "#910910",
+                        "on-background": "#191c1d",
+                        "on-error": "#ffffff",
+                        "surface-container": "#edeeef",
+                        "surface-dim": "#d9dadb",
+                        "tertiary": "#2d3f51",
+                        "secondary-fixed-dim": "#ffb783",
+                        "secondary-fixed": "#ffdcc5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "16px",
+                        "margin": "24px",
+                        "container-padding": "12px",
+                        "unit": "4px",
+                        "item-gap": "8px"
+                    },
+                    "fontFamily": {
+                        "price": ["Epilogue"],
+                        "category-header": ["Epilogue"],
+                        "item-name-ar": ["Work Sans"],
+                        "item-name-de": ["Work Sans"],
+                        "meta-label": ["Work Sans"],
+                        "description": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "price": ["16px", { "lineHeight": "1", "fontWeight": "700" }],
+                        "category-header": ["28px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "item-name-ar": ["18px", { "lineHeight": "1.4", "fontWeight": "700" }],
+                        "item-name-de": ["16px", { "lineHeight": "1.4", "fontWeight": "700" }],
+                        "meta-label": ["10px", { "lineHeight": "1", "fontWeight": "600" }],
+                        "description": ["12px", { "lineHeight": "1.5", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen pb-safe">
+<!-- TopAppBar (Web) -->
+<header class="hidden md:flex bg-red-800 dark:bg-red-950 text-white dark:text-red-100 w-full top-0 sticky z-50 border-b-2 border-red-900 dark:border-black shadow-lg">
+<div class="flex justify-between items-center w-full px-6 py-3 max-w-screen-2xl mx-auto">
+<div class="text-2xl font-black text-white italic">Al-Andalus Cuisine</div>
+<nav class="flex gap-6">
+<a class="text-red-100/80 font-medium hover:text-white hover:bg-red-700 dark:hover:bg-red-900 transition-colors px-2 py-1 rounded" href="#">Breakfast</a>
+<a class="text-white font-black border-b-2 border-white pb-1 hover:bg-red-700 dark:hover:bg-red-900 transition-colors px-2 py-1" href="#">Main</a>
+<a class="text-red-100/80 font-medium hover:text-white hover:bg-red-700 dark:hover:bg-red-900 transition-colors px-2 py-1 rounded" href="#">Drinks</a>
+<a class="text-red-100/80 font-medium hover:text-white hover:bg-red-700 dark:hover:bg-red-900 transition-colors px-2 py-1 rounded" href="#">Desserts</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hover:bg-red-700 dark:hover:bg-red-900 transition-colors p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">language</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="max-w-7xl mx-auto px-gutter py-margin md:py-8">
+<!-- Modular 3-Column Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-start">
+<!-- Column 1 -->
+<div class="flex flex-col gap-6">
+<!-- PIZZA Section -->
+<section class="bg-surface border border-outline/20 rounded-DEFAULT overflow-hidden shadow-sm">
+<div class="bg-primary text-on-primary px-4 py-3 flex justify-between items-center">
+<h2 class="font-category-header text-category-header uppercase tracking-wider">PIZZA</h2>
+<h2 class="font-category-header text-category-header" dir="rtl">بيتزا</h2>
+</div>
+<div class="flex justify-end gap-8 px-4 py-2 bg-surface-container-low border-b border-outline/20">
+<span class="font-meta-label text-meta-label text-on-surface-variant uppercase">28cm</span>
+<span class="font-meta-label text-meta-label text-on-surface-variant uppercase">32cm</span>
+</div>
+<div class="flex flex-col">
+<!-- Pizza Item 1 -->
+<div class="flex flex-col gap-2 p-4 border-b border-outline/10 last:border-0 relative">
+<div class="flex gap-4">
+<img alt="Margherita Pizza" class="w-16 h-16 rounded-full object-cover border border-outline/30 shadow-[0_2px_4px_rgba(0,0,0,0.1)] flex-shrink-0" data-alt="close-up of a classic margherita pizza with fresh basil and melted mozzarella on a rustic dark wooden table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbTHcWykd1bWIlSaqxkxJf8ZosDG4-qmpOq_brY8SpDMeY0142oETGQ_WImHpJcs7Tg_J2IWGdrfeN7M9dXIXfB1a71-_9BaD6lbqmw2TQIkPOWq-Ri_OuDAyvadnAu6Spv1w7NlE2U13XaOKkAib4c81TkqK4_vAX8O0iqGE7ZvfXI28Vu118Zy9k0SfTR-5H4izBauC7f-lgw4J0ILN-E_y1rHg30ugW8sNC4lC-bmBeRhAqNYTsH8dn1ED9jMJcg28Kkvt09Us"/>
+<div class="flex-1 flex flex-col justify-between">
+<div class="flex justify-between items-start gap-2">
+<div class="flex-1">
+<div class="flex items-center gap-1">
+<h3 class="font-item-name-de text-item-name-de text-on-surface">Margherita</h3>
+<span class="font-meta-label text-meta-label text-secondary">A,G</span>
+</div>
+<p class="font-description text-description text-on-surface-variant mt-1 line-clamp-2">Tomatensoße, Käse, Oregano</p>
+</div>
+<div class="flex-1 text-right" dir="rtl">
+<h3 class="font-item-name-ar text-item-name-ar text-on-surface">مارغريتا</h3>
+<p class="font-description text-description text-on-surface-variant mt-1 line-clamp-2">صلصة طماطم، جبن، أوريغانو</p>
+</div>
+</div>
+<div class="flex justify-end gap-6 mt-2">
+<div class="font-price text-price text-primary">7,00€</div>
+<div class="font-price text-price text-primary">9,00€</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Pizza Item 2 -->
+<div class="flex flex-col gap-2 p-4 border-b border-outline/10 last:border-0 relative">
+<div class="flex gap-4">
+<div class="w-16 h-16 rounded-full border border-outline/30 shadow-[0_2px_4px_rgba(0,0,0,0.1)] flex-shrink-0 bg-surface-container-high flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined">local_pizza</span>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div class="flex justify-between items-start gap-2">
+<div class="flex-1">
+<div class="flex items-center gap-1">
+<h3 class="font-item-name-de text-item-name-de text-on-surface">Salami</h3>
+<span class="font-meta-label text-meta-label text-secondary">A,G,2,3</span>
+</div>
+<p class="font-description text-description text-on-surface-variant mt-1 line-clamp-2">Rindersalami, Käse, Tomatensoße</p>
+</div>
+<div class="flex-1 text-right" dir="rtl">
+<h3 class="font-item-name-ar text-item-name-ar text-on-surface">سلامي</h3>
+<p class="font-description text-description text-on-surface-variant mt-1 line-clamp-2">سلامي بقري، جبن، صلصة طماطم</p>
+</div>
+</div>
+<div class="flex justify-end gap-6 mt-2">
+<div class="font-price text-price text-primary">8,50€</div>
+<div class="font-price text-price text-primary">10,50€</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Column 2 -->
+<div class="flex flex-col gap-6">
+<!-- TEIGTASCHEN Section -->
+<section class="bg-surface border border-outline/20 rounded-DEFAULT overflow-hidden shadow-sm">
+<div class="bg-primary text-on-primary px-4 py-3 flex justify-between items-center">
+<h2 class="font-category-header text-category-header uppercase tracking-wider">TEIGTASCHEN</h2>
+<h2 class="font-category-header text-category-header" dir="rtl">معجنات</h2>
+</div>
+<div class="flex justify-end gap-8 px-4 py-2 bg-surface-container-low border-b border-outline/20">
+<span class="font-meta-label text-meta-label text-on-surface-variant uppercase">K</span>
+<span class="font-meta-label text-meta-label text-on-surface-variant uppercase">G</span>
+</div>
+<div class="flex flex-col p-4 gap-4">
+<!-- Teigtasche Item 1 -->
+<div class="flex flex-col gap-2 pb-4 border-b border-outline/10 last:border-0 last:pb-0">
+<div class="flex justify-between items-start gap-4">
+<div class="flex-1">
+<h3 class="font-item-name-de text-item-name-de text-on-surface">Spinat &amp; Käse</h3>
+<p class="font-description text-description text-on-surface-variant mt-1">Gefüllt mit frischem Spinat und Feta</p>
+</div>
+<div class="flex-1 text-right" dir="rtl">
+<h3 class="font-item-name-ar text-item-name-ar text-on-surface">سبانخ وجبنة</h3>
+<p class="font-description text-description text-on-surface-variant mt-1">محشوة بالسبانخ الطازج وجبنة الفيتا</p>
+</div>
+</div>
+<div class="flex justify-end gap-6">
+<div class="font-price text-price text-primary">4,50€</div>
+<div class="font-price text-price text-primary">6,50€</div>
+</div>
+</div>
+<!-- Teigtasche Item 2 -->
+<div class="flex flex-col gap-2 pb-4 border-b border-outline/10 last:border-0 last:pb-0">
+<div class="flex justify-between items-start gap-4">
+<div class="flex-1">
+<h3 class="font-item-name-de text-item-name-de text-on-surface">Hackfleisch</h3>
+<p class="font-description text-description text-on-surface-variant mt-1">Gewürztes Rinderhack mit Zwiebeln</p>
+</div>
+<div class="flex-1 text-right" dir="rtl">
+<h3 class="font-item-name-ar text-item-name-ar text-on-surface">لحم مفروم</h3>
+<p class="font-description text-description text-on-surface-variant mt-1">لحم بقر مفروم متبل مع البصل</p>
+</div>
+</div>
+<div class="flex justify-end gap-6">
+<div class="font-price text-price text-primary">5,00€</div>
+<div class="font-price text-price text-primary">7,00€</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SANDWICH Section -->
+<section class="bg-surface border border-outline/20 rounded-DEFAULT overflow-hidden shadow-sm">
+<div class="bg-primary text-on-primary px-4 py-3 flex justify-between items-center">
+<h2 class="font-category-header text-category-header uppercase tracking-wider">SANDWICH</h2>
+<h2 class="font-category-header text-category-header" dir="rtl">سندويش</h2>
+</div>
+<div class="flex flex-col p-4 gap-4">
+<div class="flex justify-between items-center gap-4 pb-3 border-b border-outline/10 border-dotted last:border-0 last:pb-0">
+<div class="flex flex-col w-1/3">
+<h3 class="font-item-name-de text-item-name-de text-on-surface">Falafel Rolle</h3>
+</div>
+<div class="flex flex-col w-1/3 text-center">
+<span class="font-price text-price text-primary">5,50€</span>
+</div>
+<div class="flex flex-col w-1/3 text-right" dir="rtl">
+<h3 class="font-item-name-ar text-item-name-ar text-on-surface">رول فلافل</h3>
+</div>
+</div>
+<div class="flex justify-between items-center gap-4 pb-3 border-b border-outline/10 border-dotted last:border-0 last:pb-0">
+<div class="flex flex-col w-1/3">
+<h3 class="font-item-name-de text-item-name-de text-on-surface">Shawarma</h3>
+</div>
+<div class="flex flex-col w-1/3 text-center">
+<span class="font-price text-price text-primary">6,50€</span>
+</div>
+<div class="flex flex-col w-1/3 text-right" dir="rtl">
+<h3 class="font-item-name-ar text-item-name-ar text-on-surface">شاورما</h3>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Column 3 -->
+<div class="flex flex-col gap-6">
+<!-- MENÜ Section (Hero style items) -->
+<section class="bg-surface border border-outline/20 rounded-DEFAULT overflow-hidden shadow-sm">
+<div class="bg-primary text-on-primary px-4 py-3 flex justify-between items-center">
+<h2 class="font-category-header text-category-header uppercase tracking-wider">MENÜ</h2>
+<h2 class="font-category-header text-category-header" dir="rtl">وجبات</h2>
+</div>
+<div class="flex flex-col">
+<!-- Menu Item 1 -->
+<div class="flex flex-col border-b border-outline/10 last:border-0">
+<img alt="Mixed Grill" class="w-full h-40 object-cover border-b border-outline/20" data-alt="high contrast top-down view of a traditional mixed grill platter with charred meats, fresh herbs, and flatbread on a rustic ceramic plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsGditE54jV81vg4x2E7k7k2Seg1_RVAF0p2KVmwP5ftrT8mntIm6hi-p7rhCfwgA2cyg4TlJtxV-DUg_Q7QTHZ_qGd_gZzfHbAX7KArRm33W7v4ooJVOXX9R3YrUUYJGROsKbyZhgqJES_EFdbiZpWfCQKN29QieUjQo8Lr7e7mdSJHl4BSK0VguBquekw8aec5pQ54sBHFc5KLm0j45ZE7J8aOGx9z70esBQHWkGE58sHVNZIDOYDkNguWY-ycB9We3NRjVqPBQ"/>
+<div class="p-4">
+<div class="flex justify-between items-start gap-4 mb-2">
+<h3 class="font-item-name-de text-item-name-de text-on-surface">Grillteller Spezial</h3>
+<h3 class="font-item-name-ar text-item-name-ar text-on-surface text-right" dir="rtl">مشاوي مشكلة</h3>
+</div>
+<div class="flex justify-between items-start gap-4 mb-3">
+<p class="font-description text-description text-on-surface-variant flex-1">Lammspieß, Hähnchen, Kebab, serviert mit Reis, Salat und Hummus.</p>
+<p class="font-description text-description text-on-surface-variant flex-1 text-right" dir="rtl">سيخ لحم ضأن، دجاج، كباب، يقدم مع أرز، سلطة وحمص.</p>
+</div>
+<div class="flex justify-end">
+<span class="font-price text-price text-primary">18,50€</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FRÜHSTÜCK Section -->
+<section class="bg-surface border border-outline/20 rounded-DEFAULT overflow-hidden shadow-sm">
+<div class="bg-primary text-on-primary px-4 py-3 flex justify-between items-center">
+<h2 class="font-category-header text-category-header uppercase tracking-wider">FRÜHSTÜCK</h2>
+<h2 class="font-category-header text-category-header" dir="rtl">فطور</h2>
+</div>
+<div class="flex flex-col p-4 gap-4">
+<div class="flex gap-4 items-center pb-4 border-b border-outline/10 last:border-0 last:pb-0">
+<div class="flex-1">
+<h3 class="font-item-name-de text-item-name-de text-on-surface">Traditionell</h3>
+<p class="font-description text-description text-on-surface-variant mt-1">Oliven, Käse, Ei, Marmelade</p>
+</div>
+<div class="font-price text-price text-primary text-center mx-2">9,50€</div>
+<div class="flex-1 text-right" dir="rtl">
+<h3 class="font-item-name-ar text-item-name-ar text-on-surface">تقليدي</h3>
+<p class="font-description text-description text-on-surface-variant mt-1">زيتون، جبن، بيض، مربى</p>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-2 pb-safe bg-white dark:bg-gray-900 z-50 border-t border-gray-200 dark:border-gray-800 shadow-[0_-4px_10px_rgba(0,0,0,0.1)]">
+<a class="flex flex-col items-center justify-center text-red-700 dark:text-red-400 bg-red-50 dark:bg-red-900/20 rounded-xl px-3 py-1 hover:text-red-600 dark:hover:text-red-300 transition-transform translate-y-[-2px]" href="#">
+<span class="material-symbols-outlined">restaurant_menu</span>
+<span class="font-bold uppercase tracking-wider text-[11px] mt-1">Menu</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-500 dark:text-gray-400 px-3 py-1 hover:text-red-600 dark:hover:text-red-300" href="#">
+<span class="material-symbols-outlined">local_offer</span>
+<span class="font-bold uppercase tracking-wider text-[11px] mt-1">Offers</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-500 dark:text-gray-400 px-3 py-1 hover:text-red-600 dark:hover:text-red-300" href="#">
+<span class="material-symbols-outlined">shopping_basket</span>
+<span class="font-bold uppercase tracking-wider text-[11px] mt-1">Cart</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-500 dark:text-gray-400 px-3 py-1 hover:text-red-600 dark:hover:text-red-300" href="#">
+<span class="material-symbols-outlined">info</span>
+<span class="font-bold uppercase tracking-wider text-[11px] mt-1">Info</span>
+</a>
+</nav>
+<!-- Footer -->
+<footer class="bg-gray-50 dark:bg-black text-gray-900 dark:text-gray-100 full-width py-12 px-6 mt-12 border-t-4 border-red-700">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-7xl mx-auto w-full">
+<div class="flex flex-col gap-4">
+<span class="text-red-700 dark:text-red-500 font-black text-xl">Al-Andalus Cuisine</span>
+<p class="text-sm leading-relaxed">© 2024 Al-Andalus Mediterranean Kitchen. All Rights Reserved.</p>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-lg font-bold mb-2 text-primary">Links</h3>
+<nav class="flex flex-col gap-2">
+<a class="text-gray-600 dark:text-gray-400 hover:text-red-600 dark:hover:text-red-400 hover:underline hover:underline-offset-4 hover:opacity-80 transition-opacity" href="#">Impressum</a>
+<a class="text-gray-600 dark:text-gray-400 hover:text-red-600 dark:hover:text-red-400 hover:underline hover:underline-offset-4 hover:opacity-80 transition-opacity" href="#">Privacy Policy</a>
+<a class="text-gray-600 dark:text-gray-400 hover:text-red-600 dark:hover:text-red-400 hover:underline hover:underline-offset-4 hover:opacity-80 transition-opacity" href="#">Contact Us</a>
+<a class="text-gray-600 dark:text-gray-400 hover:text-red-600 dark:hover:text-red-400 hover:underline hover:underline-offset-4 hover:opacity-80 transition-opacity" href="#">Locations</a>
+</nav>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-lg font-bold mb-2 text-primary">Information</h3>
+<p class="text-sm leading-relaxed text-on-surface-variant">
+                    Allergen information available upon request.<br/>
+                    Prices include VAT.
+                </p>
+</div>
+</div>
+</footer>
+</body></html>
