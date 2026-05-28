@@ -1,19 +1,37 @@
-# React + TypeScript + Vite
+# Sama
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Bilingual digital menu platform for Syrian restaurants in Germany with Arabic and German support.
 
-Currently, two official plugins are available:
+## Project Status
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Public concept status: approximately 70% complete
+- Current state: active concept and early implementation, not a finished production release yet
+- Portfolio note: kept public because the direction is promising and the product use case is real
 
-## React Compiler
+## Product Direction
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Sama is intended to help Syrian restaurants present menus in a more polished and accessible format for both Arabic-speaking and German-speaking customers.
 
-## Expanding the ESLint configuration
+The repository currently contains foundation work and implementation progress, but the public presentation is still behind the product idea itself.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Planned Focus
+
+- Bilingual restaurant menu browsing
+- Clean mobile-first experience
+- Strong Arabic and German readability
+- Better presentation for restaurant branding and ordering context
+
+## Technical Base
+
+- React
+- TypeScript
+- Vite
+
+## Template Notes
+
+Some of the original Vite template documentation remains below for technical reference. The repository is no longer intended to be presented as a plain starter template.
+
+If you are developing a production application, you may still want to enable stricter type-aware lint rules:
 
 ```js
 export default defineConfig([
